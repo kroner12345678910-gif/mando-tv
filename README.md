@@ -56,3 +56,5 @@ Solo activa la depuración ADB en tu red doméstica de confianza.
 - La app no usa cuentas ni servidores: habla directamente con la tele o el Fire TV en tu red local.
 - Los accesos directos de apps dependen de que esa app esté instalada en el dispositivo.
 - Si el Fire TV entra en reposo profundo y apaga la wifi, no podrá recibir órdenes hasta despertarlo con su mando físico.
+
+<!-- Reintento de compilación IPA: 2026-12-22 -->
